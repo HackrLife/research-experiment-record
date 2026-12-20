@@ -22,3 +22,9 @@ The source is in [`src/main.js`](src/main.js). Run `npm run build` to copy it to
 [Source and other plugins](https://github.com/HackrLife/Obsidian-PlugIns/tree/main/plugins/research-experiment-record) · [Release downloads](https://github.com/HackrLife/research-experiment-record/releases)
 
 Licensed under the [MIT License](LICENSE).
+
+---
+
+## About this work
+
+Built by Dev Das as a personal project, on my own time and equipment. It is not connected to or endorsed by any employer. It runs on your own files and data; nothing is collected.
